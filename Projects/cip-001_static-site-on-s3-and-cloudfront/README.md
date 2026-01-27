@@ -19,11 +19,14 @@ This project provisions a static website infrastructure on AWS using Terraform. 
     - [X] Make use of modules.
     - [X] Implement the modules per environment.
     - [X] Check entire code base for proper naming, usage, files, features, etc.
-    - [ ] Add regions back into the projects
+    - [X] Add regions back into the projects
+        - [ ] Test implementation.
     - [ ] Add environments
+        - [ ] Test implementation.
     - [ ] The trustpolicies should also be environment based, as the prod branch should only dpeloy to prod, and dev only to dev.
     - [ ] Setup clean naming schemes.
     - [ ] Add variable sanitization (capitals, underscores, etc.)
+    - [ ] Tighten policies.
 - [ ] Setup Open ID Connect (OIDC) as IaC
   - [ ] Add the role to IaC
 
